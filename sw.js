@@ -1,4 +1,4 @@
-const CACHE = 'color-bloom-v12'
+const CACHE = 'color-bloom-v13'
 const FILES = [
   './',
   './index.html',
@@ -27,8 +27,36 @@ self.addEventListener('activate', (event) => {
   )
 })
 
+self.addEventListener('message', (event) => {
+  if (event.data?.type === 'SKIP_WAITING') self.skipWaiting()
+})
+
+function offline(): Response {
+  return new Response('Offline', { status: 503, headers: { 'Content-Type': 'text/plain' } })
+}
+
+function isDocument(request: Request): boolean {
+  if (request.mode === 'navigate' || request.destination === 'document') return true
+  const path = new URL(request.url).pathname
+  return path.endsWith('/') || path.endsWith('.html')
+}
+
 self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return
+  if (isDocument(event.request)) {
+    event.respondWith(
+      fetch(event.request)
+        .then((response) => {
+          if (response.ok) {
+            const copy = response.clone()
+            caches.open(CACHE).then((cache) => cache.put(event.request, copy))
+          }
+          return response
+        })
+        .catch(async () => (await caches.match(event.request)) || (await caches.match('./index.html')) || offline()),
+    )
+    return
+  }
   event.respondWith(
     caches.match(event.request).then((cached) => {
       if (cached) return cached
@@ -40,7 +68,7 @@ self.addEventListener('fetch', (event) => {
           }
           return response
         })
-        .catch(() => caches.match('./index.html'))
+        .catch(async () => (await caches.match('./index.html')) || offline())
     }),
   )
 })
