@@ -4,7 +4,7 @@ A cozy sort puzzle for a phone browser. Stack colorful seeds into little pots. A
 
 There are three gardens of 100 levels: Easy, Hard, and Impossible. Easy is the place to start. Hard opens after Easy pot 10 (a save that already has Hard progress stays open). Impossible opens after Hard pot 10. Every level was checked by a solver before it shipped.
 
-Today's bloom is one puzzle for everyone, dated in America/Chicago. Finishing it keeps a streak on this phone. Hint shows one good pour and caps that try at 2 stars. Each color is a little character with its own shape: a rosebud, an apricot, a lemon, a lime, a raindrop, a plum, a berry, and a caramel. Color marks add an extra badge unless you turn them off in Settings.
+Today's bloom is one puzzle for everyone, dated in America/Chicago. Finishing it keeps a streak on this phone. Hint shows one good pour and caps that try at 2 stars. Each color is a little character with its own shape: a rosebud, an apricot, a lemon, a lime, a raindrop, a plum, a raspberry, and a caramel. Raspberry joins at Easy 70 and caramel at Easy 85. Both show up through Hard and Impossible, and in the daily rotation. Color marks add an extra badge unless you turn them off in Settings.
 
 Progress stays on the device. There are no ads and no tracking. See [privacy.html](privacy.html).
 
