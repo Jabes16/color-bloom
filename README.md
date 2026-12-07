@@ -1,6 +1,6 @@
 # Color Bloom
 
-A cozy offline sort puzzle for a phone browser. Stack colorful seeds into little pots. A pot blooms when it holds every seed of one color, even if the pot is taller than the stack.
+A cozy offline sort puzzle for a phone browser. Stack colorful seeds into cartoon flowerpots. Every pot in a level holds the same number of seeds, shown as numbered dots on the pot. A pot blooms when it holds every seed of one color.
 
 There are three gardens: Easy (400), Hard (320), and Impossible (280). Easy is the place to start. Hard opens after Easy pot 10. Impossible opens after Hard pot 10. Today's bloom is one short puzzle for everyone, dated in America/Chicago, and it stays locked until Easy pot 10 is cleared. Every listed move count was checked by a solver before it shipped.
 
