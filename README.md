@@ -1,12 +1,14 @@
 # Color Bloom
 
-A cozy sort puzzle for a phone browser. Stack colorful seeds into little pots. A pot blooms when it is full of one color, and the garden is done when every color has bloomed.
+A cozy offline sort puzzle for a phone browser. Stack colorful seeds into little pots. A pot blooms when it holds every seed of one color, even if the pot is taller than the stack.
 
-There are three gardens of 100 levels: Easy, Hard, and Impossible. Easy is the place to start. Hard opens after Easy pot 10 (a save that already has Hard progress stays open). Impossible opens after Hard pot 10. Every level was checked by a solver before it shipped.
+There are three gardens: Easy (400), Hard (320), and Impossible (280). Easy is the place to start. Hard opens after Easy pot 10. Impossible opens after Hard pot 10. Today's bloom is one short puzzle for everyone, dated in America/Chicago, and it stays locked until Easy pot 10 is cleared. Every listed move count was checked by a solver before it shipped.
 
-Today's bloom is one puzzle for everyone, dated in America/Chicago. Finishing it keeps a streak on this phone. Hint shows one good pour and caps that try at 2 stars. Each color is a little character with its own shape: a rosebud, an apricot, a lemon, a lime, a raindrop, a plum, a raspberry, and a caramel. Raspberry joins at Easy 70 and caramel at Easy 85. Both show up through Hard and Impossible, and in the daily rotation. Color marks add an extra badge unless you turn them off in Settings.
+Some pots drip one seed, only pour one way, accept a single color, keep a rooted seed, seal after a few pours, or stay latched until other pots bloom or a few pours have passed. Color marks sit on each seed unless you turn them off in Settings.
 
-Progress stays on the device. There are no ads and no tracking. See [privacy.html](privacy.html).
+Wonder Seeds are earned by clearing pots. Spend them on characters, board themes, and garden decorations. Nothing costs real money.
+
+Progress stays on the device. There are no ads, accounts, or tracking. See [privacy.html](privacy.html).
 
 ## Play
 
@@ -15,19 +17,17 @@ npm install
 npm run dev
 ```
 
-The game runs at <http://127.0.0.1:43117>. Open that address on a phone that shares the computer's Wi-Fi. Use the computer's address, not `localhost`.
-
 ## Check the puzzles
 
 ```bash
 npm run verify
 ```
 
-That replays every solution and checks that the listed move count is the shortest one.
+That replays every solution, checks that the listed move count is the shortest one, and walks each optimal path to be sure a solvable board is never called stuck.
 
 ## Site files
 
-A static copy for GitHub Pages lives as a single `index.html` plus these neighbors:
+A static copy for GitHub Pages is one `index.html` plus:
 
 - `privacy.html`
 - `manifest.json`
@@ -35,5 +35,3 @@ A static copy for GitHub Pages lives as a single `index.html` plus these neighbo
 - `icon-192.png`
 - `icon-512.png`
 - `apple-touch-icon.png`
-
-Put them in the repository root. The service worker caches them so a later visit can play offline.
