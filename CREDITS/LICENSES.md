@@ -11,6 +11,31 @@ Color Bloom bundles these files locally. Nothing is loaded from the network at r
 - Direct file: https://opengameart.org/sites/default/files/Heavenly%20Loop_0.ogg
 - License: CC0 1.0 (public domain). https://creativecommons.org/publicdomain/zero/1.0/
 - Re-encoded with ffmpeg (libvorbis) so the loop stays small. The music itself is unchanged in authorship.
+- Used for the Spring meadow chapter theme.
+
+- `public/audio/glass.ogg`
+- Title: Blue Meadow In Green Sky
+- Author: yd
+- Source: https://opengameart.org/content/blue-meadow-in-green-sky
+- Direct file: https://opengameart.org/sites/default/files/BMGS.ogg
+- License: CC0 1.0 (public domain). https://creativecommons.org/publicdomain/zero/1.0/
+- Re-encoded to mono Vorbis. Used for the Greenhouse chapter theme.
+
+- `public/audio/amber.ogg`
+- Title: Iremos Forest Theme Loop
+- Author: beardalaxy
+- Source: https://opengameart.org/content/iremos-forest-theme-loop
+- Direct file: https://opengameart.org/sites/default/files/iremos_forest_in_game.ogg
+- License: CC0 1.0 (public domain). https://creativecommons.org/publicdomain/zero/1.0/
+- Re-encoded to mono Vorbis. Used for the Autumn orchard chapter theme.
+
+- `public/audio/night.ogg`
+- Title: Rizy's Sleep music
+- Author: Rizy
+- Source: https://opengameart.org/content/rizys-sleep-music
+- Direct file: https://opengameart.org/sites/default/files/sleep_music.ogg
+- License: CC0 1.0 (public domain). https://creativecommons.org/publicdomain/zero/1.0/
+- Re-encoded to mono Vorbis. Used for the Moonlit garden chapter theme.
 
 ## Sound effects
 
