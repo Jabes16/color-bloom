@@ -1,4 +1,4 @@
-const CACHE = 'color-bloom-v21'
+const CACHE = 'color-bloom-v22'
 const FILES = [
   './',
   './index.html',
