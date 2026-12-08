@@ -6,13 +6,13 @@ There are three gardens: Easy (400), Hard (320), and Impossible (280). Easy is t
 
 Some pots drip one seed, only pour one way, accept a single color, keep a rooted seed, seal after a few pours, or stay latched until other pots bloom or a few pours have passed. Color marks sit on each seed unless you turn them off in Settings.
 
-Wonder Seeds are earned by clearing pots. Spend them on characters, board themes, and garden decorations. Nothing costs real money.
+Petals are earned by clearing pots. Spend them on characters, board themes, and garden decorations. Nothing costs real money.
 
 Progress stays on the device. There are no ads, accounts, or tracking. See [privacy.html](privacy.html).
 
 ## Play
 
-Open [index.html?v=28](./index.html?v=28) after a build, or:
+Open [index.html?v=29](./index.html?v=29) after a build, or:
 
 ```bash
 npm install
