@@ -12,7 +12,7 @@ Progress stays on the device. There are no ads, accounts, or tracking. See [priv
 
 ## Play
 
-Open [index.html?v=29](./index.html?v=29) after a build, or:
+Open [index.html?v=30](./index.html?v=30) after a build, or:
 
 ```bash
 npm install

@@ -1,10 +1,13 @@
-const CACHE = 'color-bloom-v27'
+const CACHE = 'color-bloom-v28'
 const FILES = [
   './',
-  './?v=29',
+  './?v=30',
   './index.html',
-  './index.html?v=29',
+  './index.html?v=30',
   './audio/music.ogg',
+  './audio/glass.ogg',
+  './audio/amber.ogg',
+  './audio/night.ogg',
   './audio/pick.ogg',
   './audio/drop.ogg',
   './audio/bloom.ogg',
