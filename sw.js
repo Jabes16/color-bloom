@@ -1,9 +1,9 @@
-const CACHE = 'pipkin-patch-v34'
+const CACHE = 'pipkin-patch-v35'
 const FILES = [
   './',
-  './?v=36',
+  './?v=37',
   './index.html',
-  './index.html?v=36',
+  './index.html?v=37',
   './audio/menu.ogg',
   './audio/meadow.ogg',
   './audio/greenhouse.ogg',
