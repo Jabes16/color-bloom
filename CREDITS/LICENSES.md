@@ -4,38 +4,47 @@ Color Bloom bundles these files locally. Nothing is loaded from the network at r
 
 ## Music
 
-- `public/audio/music.ogg`
-- Title: Heavenly Loop
-- Author: isaiah658
-- Source: https://opengameart.org/content/heavenly-loop
-- Direct file: https://opengameart.org/sites/default/files/Heavenly%20Loop_0.ogg
-- License: CC0 1.0 (public domain). https://creativecommons.org/publicdomain/zero/1.0/
-- Re-encoded with ffmpeg (libvorbis) so the loop stays small. The music itself is unchanged in authorship.
-- Used for the Spring meadow chapter theme.
+Five cheerful acoustic loops. The game picks a different one for each level, so it does not repeat a single song. The earlier ambient tracks (Heavenly Loop, Blue Meadow, Iremos Forest, Rizy's Sleep music) are not in this build. Each file below is CC0 and was re-encoded to mono Vorbis.
 
-- `public/audio/glass.ogg`
-- Title: Blue Meadow In Green Sky
-- Author: yd
-- Source: https://opengameart.org/content/blue-meadow-in-green-sky
-- Direct file: https://opengameart.org/sites/default/files/BMGS.ogg
-- License: CC0 1.0 (public domain). https://creativecommons.org/publicdomain/zero/1.0/
-- Re-encoded to mono Vorbis. Used for the Greenhouse chapter theme.
+- `public/audio/uke.ogg`
+- Title: Happy Ukulele Island Surfing Theme
+- Author: Tarush Singhal
+- Source: https://opengameart.org/content/happy-ukelele-island-surfing-theme
+- Direct file: https://opengameart.org/sites/default/files/ukele.mp3
+- License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/
+- Why it fits: a bright ukulele strum, the sound of a sunny garden game.
 
-- `public/audio/amber.ogg`
-- Title: Iremos Forest Theme Loop
-- Author: beardalaxy
-- Source: https://opengameart.org/content/iremos-forest-theme-loop
-- Direct file: https://opengameart.org/sites/default/files/iremos_forest_in_game.ogg
-- License: CC0 1.0 (public domain). https://creativecommons.org/publicdomain/zero/1.0/
-- Re-encoded to mono Vorbis. Used for the Autumn orchard chapter theme.
+- `public/audio/guitar.ogg`
+- Title: Acoustic Guitar Solo Tune (9050)
+- Author: Tozan
+- Source: https://opengameart.org/content/midi-pack-1-24-new-tunes
+- Direct file: https://opengameart.org/sites/default/files/9050acousticguitarsolo1.ogg
+- License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/
+- Why it fits: a plain acoustic guitar melody, warm and unhurried.
 
-- `public/audio/night.ogg`
-- Title: Rizy's Sleep music
-- Author: Rizy
-- Source: https://opengameart.org/content/rizys-sleep-music
-- Direct file: https://opengameart.org/sites/default/files/sleep_music.ogg
-- License: CC0 1.0 (public domain). https://creativecommons.org/publicdomain/zero/1.0/
-- Re-encoded to mono Vorbis. Used for the Moonlit garden chapter theme.
+- `public/audio/piano.ogg`
+- Title: Short Piano Song Loop
+- Author: frosty ham
+- Source: https://opengameart.org/content/short-piano-song-loop
+- Direct file: https://opengameart.org/sites/default/files/pianosong.ogg
+- License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/
+- Why it fits: a light piano phrase, gentle enough to sit under sorting.
+
+- `public/audio/kalimba.ogg`
+- Title: Short kalimba loop
+- Author: extenz
+- Source: https://opengameart.org/content/short-kalimba-loop
+- Direct file: https://opengameart.org/sites/default/files/Kalimba.ogg
+- License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/
+- Why it fits: plucked kalimba notes, playful and wooden, not electronic.
+
+- `public/audio/marimba.ogg`
+- Title: Jungle Simple Style 1
+- Author: Tozan
+- Source: https://opengameart.org/content/jungle-simple-style-1
+- Direct file: https://opengameart.org/sites/default/files/junglesimplesyle1.ogg
+- License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/
+- Why it fits: marimba and vibraphone, a bouncy mallet tune for kids.
 
 ## Sound effects
 
