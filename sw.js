@@ -1,14 +1,16 @@
-const CACHE = 'color-bloom-v29'
+const CACHE = 'pipkin-patch-v30'
 const FILES = [
   './',
-  './?v=31',
+  './?v=32',
   './index.html',
-  './index.html?v=31',
-  './audio/uke.ogg',
-  './audio/guitar.ogg',
-  './audio/piano.ogg',
-  './audio/kalimba.ogg',
-  './audio/marimba.ogg',
+  './index.html?v=32',
+  './audio/menu.ogg',
+  './audio/meadow.ogg',
+  './audio/greenhouse.ogg',
+  './audio/orchard.ogg',
+  './audio/moon.ogg',
+  './audio/birds.ogg',
+  './audio/sting.ogg',
   './audio/pick.ogg',
   './audio/drop.ogg',
   './audio/bloom.ogg',
@@ -35,7 +37,14 @@ self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches
       .keys()
-      .then((keys) => Promise.all(keys.filter((key) => key !== CACHE).map((key) => caches.delete(key))))
+      .then((keys) =>
+        Promise.all(
+          keys
+            // Drops every previous cache, including color-bloom-v29 and color-bloom-v30.
+            .filter((key) => key !== CACHE)
+            .map((key) => caches.delete(key)),
+        ),
+      )
       .then(() => self.clients.claim()),
   )
 })

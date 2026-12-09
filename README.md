@@ -1,4 +1,4 @@
-# Color Bloom
+# Pipkin Patch
 
 A cozy offline sort puzzle for a phone browser. Stack colorful fruit and treats into cartoon flowerpots. Every pot in a level holds the same number of pieces, shown as dots on the pot. A pot blooms when it holds every piece of one color.
 
@@ -12,7 +12,7 @@ Progress stays on the device. There are no ads, accounts, or tracking. See [priv
 
 ## Play
 
-Open [index.html?v=31](./index.html?v=31) after a build, or:
+Open [index.html?v=32](./index.html?v=32) after a build, or:
 
 ```bash
 npm install
