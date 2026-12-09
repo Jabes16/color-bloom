@@ -1,50 +1,52 @@
 # Audio credits
 
-Color Bloom bundles these files locally. Nothing is loaded from the network at runtime.
+Pipkin Patch bundles these files locally. Nothing is loaded from the network at runtime.
 
 ## Music
 
-Five cheerful acoustic loops. The game picks a different one for each level, so it does not repeat a single song. The earlier ambient tracks (Heavenly Loop, Blue Meadow, Iremos Forest, Rizy's Sleep music) are not in this build. Each file below is CC0 and was re-encoded to mono Vorbis.
+Chapter loops, the menu, birds, and the win sting. Each page below lists CC0. The files were re-encoded to mono Vorbis, loudness-matched near −18 LUFS, and the loops had their edge silence trimmed with a short crossfade so they repeat cleanly. Peaks stay under 0 dB. The older ukulele, guitar, piano, and marimba loops are not in this build.
 
-- `public/audio/uke.ogg`
-- Title: Happy Ukulele Island Surfing Theme
-- Author: Tarush Singhal
-- Source: https://opengameart.org/content/happy-ukelele-island-surfing-theme
-- Direct file: https://opengameart.org/sites/default/files/ukele.mp3
-- License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/
-- Why it fits: a bright ukulele strum, the sound of a sunny garden game.
+- `public/audio/menu.ogg` — menu and level select
+- Title: Cozy Puzzle Title
+- Author: MintoDog
+- Source: https://opengameart.org/content/cozy-puzzle-title
+- License: CC0. Confirmed on that page.
 
-- `public/audio/guitar.ogg`
-- Title: Acoustic Guitar Solo Tune (9050)
-- Author: Tozan
-- Source: https://opengameart.org/content/midi-pack-1-24-new-tunes
-- Direct file: https://opengameart.org/sites/default/files/9050acousticguitarsolo1.ogg
-- License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/
-- Why it fits: a plain acoustic guitar melody, warm and unhurried.
+- `public/audio/meadow.ogg` — meadow chapters
+- Title: Cozy Puzzle In-Game 1
+- Author: MintoDog
+- Source: https://opengameart.org/content/cozy-puzzle-in-game-1
+- License: CC0. Confirmed on that page.
 
-- `public/audio/piano.ogg`
-- Title: Short Piano Song Loop
-- Author: frosty ham
-- Source: https://opengameart.org/content/short-piano-song-loop
-- Direct file: https://opengameart.org/sites/default/files/pianosong.ogg
-- License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/
-- Why it fits: a light piano phrase, gentle enough to sit under sorting.
+- `public/audio/greenhouse.ogg` — greenhouse chapters
+- Title: Cozy Puzzle In-Game 3
+- Author: MintoDog
+- Source: https://opengameart.org/content/cozy-puzzle-in-game-3
+- License: CC0. Confirmed on that page.
 
-- `public/audio/kalimba.ogg`
-- Title: Short kalimba loop
-- Author: extenz
-- Source: https://opengameart.org/content/short-kalimba-loop
-- Direct file: https://opengameart.org/sites/default/files/Kalimba.ogg
-- License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/
-- Why it fits: plucked kalimba notes, playful and wooden, not electronic.
+- `public/audio/orchard.ogg` — orchard chapters
+- Title: Music Box Cute Tune
+- Author: Aureolus_Omicron
+- Source: https://opengameart.org/content/4-music-box-tracks
+- License: CC0. Confirmed on that page.
 
-- `public/audio/marimba.ogg`
-- Title: Jungle Simple Style 1
-- Author: Tozan
-- Source: https://opengameart.org/content/jungle-simple-style-1
-- Direct file: https://opengameart.org/sites/default/files/junglesimplesyle1.ogg
-- License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/
-- Why it fits: marimba and vibraphone, a bouncy mallet tune for kids.
+- `public/audio/moon.ogg` — moon chapters
+- Title: Magic Puzzle In-Game 1
+- Author: MintoDog
+- Source: https://opengameart.org/content/magic-puzzle-in-game-1
+- License: CC0. Confirmed on that page.
+
+- `public/audio/birds.ogg` — birdsong under the music
+- Title: Ambient Bird Sounds
+- Author: isaiah658
+- Source: https://opengameart.org/content/ambient-bird-sounds
+- License: CC0. Confirmed on that page.
+
+- `public/audio/sting.ogg` — level clear
+- Title: Cozy Puzzle Clear (Jingle)
+- Author: MintoDog
+- Source: https://opengameart.org/content/cozy-puzzle-jingle-result
+- License: CC0. Confirmed on that page.
 
 ## Sound effects
 
