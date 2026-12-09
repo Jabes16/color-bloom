@@ -2,7 +2,7 @@
 
 A cozy offline sort puzzle for a phone browser. Stack colorful fruit and treats into cartoon flowerpots. Every pot in a level holds the same number of pieces, shown as dots on the pot. A pot blooms when it holds every piece of one color.
 
-There are three gardens: Easy (400), Hard (320), and Impossible (280). Easy is the place to start. Hard opens after Easy pot 10. Impossible opens after Hard pot 10. Today's bloom is one short puzzle for everyone, dated in America/Chicago, and it stays locked until Easy pot 10 is cleared. Every listed move count was checked by a solver before it shipped.
+There are three gardens: Easy (400), Hard (320), and Impossible (280). Easy is the place to start. Earn 30 stars to unlock Hard (Easy pot 10 still opens it on older saves). Finish Hard level 10 to unlock Impossible. Today's bloom is one short puzzle for everyone, dated in America/Chicago. Every listed move count was checked by a solver before it shipped.
 
 Some pots move one piece at a time, only move one way, accept a single color, keep a rooted piece, seal after a few moves, or stay latched until other pots bloom or a few moves have passed. Color marks sit on each piece unless you turn them off in Settings.
 
@@ -12,7 +12,7 @@ Progress stays on the device. There are no ads, accounts, or tracking. See [priv
 
 ## Play
 
-Open [index.html?v=35](./index.html?v=35) after a build, or:
+Open [index.html?v=36](./index.html?v=36) after a build, or:
 
 ```bash
 npm install
