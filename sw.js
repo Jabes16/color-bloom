@@ -1,13 +1,14 @@
-const CACHE = 'color-bloom-v28'
+const CACHE = 'color-bloom-v29'
 const FILES = [
   './',
-  './?v=30',
+  './?v=31',
   './index.html',
-  './index.html?v=30',
-  './audio/music.ogg',
-  './audio/glass.ogg',
-  './audio/amber.ogg',
-  './audio/night.ogg',
+  './index.html?v=31',
+  './audio/uke.ogg',
+  './audio/guitar.ogg',
+  './audio/piano.ogg',
+  './audio/kalimba.ogg',
+  './audio/marimba.ogg',
   './audio/pick.ogg',
   './audio/drop.ogg',
   './audio/bloom.ogg',

@@ -1,10 +1,10 @@
 # Color Bloom
 
-A cozy offline sort puzzle for a phone browser. Stack colorful seeds into cartoon flowerpots. Every pot in a level holds the same number of seeds, shown as numbered dots on the pot. A pot blooms when it holds every seed of one color.
+A cozy offline sort puzzle for a phone browser. Stack colorful fruit and treats into cartoon flowerpots. Every pot in a level holds the same number of pieces, shown as dots on the pot. A pot blooms when it holds every piece of one color.
 
 There are three gardens: Easy (400), Hard (320), and Impossible (280). Easy is the place to start. Hard opens after Easy pot 10. Impossible opens after Hard pot 10. Today's bloom is one short puzzle for everyone, dated in America/Chicago, and it stays locked until Easy pot 10 is cleared. Every listed move count was checked by a solver before it shipped.
 
-Some pots drip one seed, only pour one way, accept a single color, keep a rooted seed, seal after a few pours, or stay latched until other pots bloom or a few pours have passed. Color marks sit on each seed unless you turn them off in Settings.
+Some pots move one piece at a time, only move one way, accept a single color, keep a rooted piece, seal after a few moves, or stay latched until other pots bloom or a few moves have passed. Color marks sit on each piece unless you turn them off in Settings.
 
 Petals are earned by clearing pots. Spend them on characters, board themes, and garden decorations. Nothing costs real money.
 
@@ -12,7 +12,7 @@ Progress stays on the device. There are no ads, accounts, or tracking. See [priv
 
 ## Play
 
-Open [index.html?v=30](./index.html?v=30) after a build, or:
+Open [index.html?v=31](./index.html?v=31) after a build, or:
 
 ```bash
 npm install
