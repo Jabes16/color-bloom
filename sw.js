@@ -1,96 +1,133 @@
-const CACHE = 'pipkin-patch-v35'
+const CACHE = 'pipkin-patch-v36'
 const FILES = [
   './',
-  './?v=37',
+  './?v=38',
   './index.html',
-  './index.html?v=37',
-  './audio/menu.ogg',
-  './audio/meadow.ogg',
-  './audio/greenhouse.ogg',
-  './audio/orchard.ogg',
-  './audio/moon.ogg',
-  './audio/birds.ogg',
-  './audio/sting.ogg',
-  './audio/pick.ogg',
-  './audio/drop.ogg',
-  './audio/bloom.ogg',
-  './audio/win.ogg',
-  './audio/tap.ogg',
-  './audio/cheer.ogg',
+  './index.html?v=38',
   './privacy.html',
+  './credits.html',
   './manifest.json',
+  './favicon.svg',
   './icon-192.png',
   './icon-512.png',
   './apple-touch-icon.png',
+  './fonts/fredoka.woff2',
+  './audio/menu.ogg',
+  './audio/menu.m4a',
+  './audio/meadow.ogg',
+  './audio/meadow.m4a',
+  './audio/greenhouse.ogg',
+  './audio/greenhouse.m4a',
+  './audio/orchard.ogg',
+  './audio/orchard.m4a',
+  './audio/moon.ogg',
+  './audio/moon.m4a',
+  './audio/birds.ogg',
+  './audio/birds.m4a',
+  './audio/sting.ogg',
+  './audio/sting.m4a',
+  './audio/pick.ogg',
+  './audio/pick.m4a',
+  './audio/drop.ogg',
+  './audio/drop.m4a',
+  './audio/bloom.ogg',
+  './audio/bloom.m4a',
+  './audio/win.ogg',
+  './audio/win.m4a',
+  './audio/tap.ogg',
+  './audio/tap.m4a',
+  './audio/cheer.ogg',
+  './audio/cheer.m4a',
 ]
 
-self.addEventListener('install', (event) => {
+self.addEventListener('install', function (event) {
   event.waitUntil(
     caches
       .open(CACHE)
-      .then((cache) => cache.addAll(FILES))
-      .then(() => self.skipWaiting()),
+      .then(function (cache) {
+        return cache.addAll(FILES)
+      })
+      .then(function () {
+        return self.skipWaiting()
+      }),
   )
 })
 
-self.addEventListener('activate', (event) => {
+self.addEventListener('activate', function (event) {
   event.waitUntil(
     caches
       .keys()
-      .then((keys) =>
-        Promise.all(
+      .then(function (keys) {
+        return Promise.all(
           keys
-            // Drops every previous cache, including color-bloom-v29 and color-bloom-v30.
-            .filter((key) => key !== CACHE)
-            .map((key) => caches.delete(key)),
-        ),
-      )
-      .then(() => self.clients.claim()),
+            .filter(function (key) {
+              return key !== CACHE
+            })
+            .map(function (key) {
+              return caches.delete(key)
+            }),
+        )
+      })
+      .then(function () {
+        return self.clients.claim()
+      }),
   )
 })
 
-self.addEventListener('message', (event) => {
-  if (event.data?.type === 'SKIP_WAITING') self.skipWaiting()
+self.addEventListener('message', function (event) {
+  if (event.data && event.data.type === 'SKIP_WAITING') self.skipWaiting()
 })
 
-function offline(): Response {
+function offline() {
   return new Response('Offline', { status: 503, headers: { 'Content-Type': 'text/plain' } })
 }
 
-function isDocument(request: Request): boolean {
+function isDocument(request) {
   if (request.mode === 'navigate' || request.destination === 'document') return true
-  const path = new URL(request.url).pathname
+  var path = new URL(request.url).pathname
   return path.endsWith('/') || path.endsWith('.html')
 }
 
-self.addEventListener('fetch', (event) => {
+self.addEventListener('fetch', function (event) {
   if (event.request.method !== 'GET') return
   if (isDocument(event.request)) {
     event.respondWith(
       fetch(event.request)
-        .then((response) => {
+        .then(function (response) {
           if (response.ok) {
-            const copy = response.clone()
-            caches.open(CACHE).then((cache) => cache.put(event.request, copy))
+            var copy = response.clone()
+            caches.open(CACHE).then(function (cache) {
+              cache.put(event.request, copy)
+            })
           }
           return response
         })
-        .catch(async () => (await caches.match(event.request)) || (await caches.match('./index.html')) || offline()),
+        .catch(function () {
+          return caches.match(event.request).then(function (cached) {
+            return cached || caches.match('./index.html') || offline()
+          })
+        }),
     )
     return
   }
   event.respondWith(
-    caches.match(event.request).then((cached) => {
+    caches.match(event.request).then(function (cached) {
       if (cached) return cached
       return fetch(event.request)
-        .then((response) => {
+        .then(function (response) {
           if (response.ok) {
-            const copy = response.clone()
-            caches.open(CACHE).then((cache) => cache.put(event.request, copy))
+            var copy = response.clone()
+            caches.open(CACHE).then(function (cache) {
+              cache.put(event.request, copy)
+            })
           }
           return response
         })
-        .catch(async () => (await caches.match('./index.html')) || offline())
+        .catch(function () {
+          return caches.match('./index.html').then(function (page) {
+            return page || offline()
+          })
+        })
     }),
   )
 })

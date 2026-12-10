@@ -3,10 +3,12 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
     <meta name="theme-color" content="#fff6ee" />
     <title>Privacy · Pipkin Patch</title>
     <style>
-      :root { color: #2a120c; font-family: "Avenir Next", Avenir, "Trebuchet MS", sans-serif; font-size: 100%; }
+      @font-face { font-family: Fredoka; font-weight: 500 700; src: url("./fonts/fredoka.woff2") format("woff2"); }
+      :root { color-scheme: light; color: #2a120c; font-family: Fredoka, "Avenir Next", sans-serif; font-size: 100%; }
       body { margin: 0; min-height: 100vh; background: linear-gradient(180deg, #efe6ff 0%, #fff6ee 50%, #ffe4d8 100%); }
       main { width: min(100% - 32px, 640px); margin: 0 auto; padding: 28px 0 48px; }
       a { color: #7a2f6b; font-weight: 800; }
@@ -16,7 +18,7 @@
   </head>
   <body>
     <main>
-      <p><a href="index.html">Back to Pipkin Patch</a></p>
+      <p><a href="index.html?v=38">Back to Pipkin Patch</a> · <a href="credits.html">Audio credits</a></p>
       <h1>Privacy</h1>
       <p>This policy covers the Pipkin Patch website and the Pipkin Patch app. They are the same game.</p>
       <p>Pipkin Patch does not collect personal information. There is no account, no advertising, and no analytics. Nothing you do is sent to a server.</p>

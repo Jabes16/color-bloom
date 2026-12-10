@@ -12,7 +12,7 @@ Progress stays on the device. There are no ads, accounts, or tracking. See [priv
 
 ## Play
 
-Open [index.html?v=37](./index.html?v=37) after a build, or:
+Open [index.html?v=38](./index.html?v=38) after a build, or:
 
 ```bash
 npm install
@@ -32,6 +32,7 @@ That replays every solution, checks that the listed move count is the shortest o
 A static copy for GitHub Pages is one `index.html` plus:
 
 - `privacy.html`
+- `credits.html`
 - `manifest.json`
 - `sw.js`
 - `icon-192.png`
