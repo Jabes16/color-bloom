@@ -1,10 +1,16 @@
+# Credits
+
+## Type
+
+Fredoka, a rounded sans by the Fredoka Project. The file is `public/fonts/fredoka.woff2`. The SIL Open Font License is in `public/fonts/OFL.txt`. The game loads the font from this copy. It does not fetch a font from the network.
+
 # Audio credits
 
 Pipkin Patch bundles these files locally. Nothing is loaded from the network at runtime.
 
 ## Music
 
-Chapter loops, the menu, birds, and the win sting. Each page below lists CC0. The files were re-encoded to mono Vorbis, loudness-matched near −18 LUFS, and the loops had their edge silence trimmed with a short crossfade so they repeat cleanly. Peaks stay under 0 dB. The older ukulele, guitar, piano, and marimba loops are not in this build.
+Chapter loops, the menu, birds, and the win sting. Each page below lists CC0. The files were re-encoded to mono Vorbis, loudness-matched near −18 LUFS, and each music loop was recut with a 350ms crossfade so the seam does not click. The same recordings are also stored as AAC `.m4a` files next to the `.ogg` files. Peaks stay under 0 dB. The older ukulele, guitar, piano, and marimba loops are not in this build.
 
 - `public/audio/menu.ogg` — menu and level select
 - Title: Cozy Puzzle Title
