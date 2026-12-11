@@ -10,7 +10,7 @@ Pipkin Patch bundles these files locally. Nothing is loaded from the network at 
 
 ## Music
 
-Chapter loops, the menu, birds, and the win sting. Each page below lists CC0. The files were re-encoded to mono Vorbis, loudness-matched near −18 LUFS, and each music loop was recut with a 350ms crossfade so the seam does not click. The same recordings are also stored as AAC `.m4a` files next to the `.ogg` files. Peaks stay under 0 dB. Nine older loops remain in `audio/` and are not played: `uke.ogg`, `guitar.ogg`, `piano.ogg`, `marimba.ogg`, `kalimba.ogg`, `amber.ogg`, `glass.ogg`, `music.ogg`, and `night.ogg`. They stay in the repo for now.
+Chapter loops, the menu, birds, and the win sting. Each page below lists CC0. The files were re-encoded to mono Vorbis, loudness-matched near −18 LUFS, and each music loop was pre-cut with a short equal-power crossfade at the loop boundary so playback does not trim the file on the main thread. The AAC `.m4a` copies use the same cut. The same recordings are also stored as AAC `.m4a` files next to the `.ogg` files. Peaks stay under 0 dB. Nine older loops remain in `audio/` and are not played: `uke.ogg`, `guitar.ogg`, `piano.ogg`, `marimba.ogg`, `kalimba.ogg`, `amber.ogg`, `glass.ogg`, `music.ogg`, and `night.ogg`. They stay in the repo for now.
 
 - `audio/menu.ogg` — menu and level select
 - Title: Cozy Puzzle Title
