@@ -1,9 +1,6 @@
-const CACHE = 'pipkin-patch-v38'
+const CACHE = 'pipkin-patch-v39'
 const SHELL = [
-  './',
-  './?v=40',
   './index.html',
-  './index.html?v=40',
   './privacy.html',
   './credits.html',
   './manifest.json',
@@ -27,6 +24,7 @@ const SHELL = [
   './audio/cheer.ogg',
   './audio/cheer.m4a',
   './audio/menu.ogg',
+  './audio/menu.m4a',
 ]
 
 self.addEventListener('install', function (event) {
@@ -92,14 +90,14 @@ self.addEventListener('fetch', function (event) {
           if (response.ok) {
             var copy = response.clone()
             caches.open(CACHE).then(function (cache) {
-              cache.put(event.request, copy)
+              cache.put('./index.html', copy)
             })
           }
           return response
         })
         .catch(function () {
-          return caches.match(event.request).then(function (cached) {
-            return cached || caches.match('./index.html') || offline()
+          return caches.match('./index.html').then(function (cached) {
+            return cached || offline()
           })
         }),
     )
