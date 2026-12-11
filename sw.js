@@ -1,9 +1,9 @@
-const CACHE = 'pipkin-patch-v36'
-const FILES = [
+const CACHE = 'pipkin-patch-v37'
+const SHELL = [
   './',
-  './?v=38',
+  './?v=39',
   './index.html',
-  './index.html?v=38',
+  './index.html?v=39',
   './privacy.html',
   './credits.html',
   './manifest.json',
@@ -12,20 +12,8 @@ const FILES = [
   './icon-512.png',
   './apple-touch-icon.png',
   './fonts/fredoka.woff2',
-  './audio/menu.ogg',
-  './audio/menu.m4a',
-  './audio/meadow.ogg',
-  './audio/meadow.m4a',
-  './audio/greenhouse.ogg',
-  './audio/greenhouse.m4a',
-  './audio/orchard.ogg',
-  './audio/orchard.m4a',
-  './audio/moon.ogg',
-  './audio/moon.m4a',
-  './audio/birds.ogg',
-  './audio/birds.m4a',
-  './audio/sting.ogg',
-  './audio/sting.m4a',
+  './audio/tap.ogg',
+  './audio/tap.m4a',
   './audio/pick.ogg',
   './audio/pick.m4a',
   './audio/drop.ogg',
@@ -34,8 +22,8 @@ const FILES = [
   './audio/bloom.m4a',
   './audio/win.ogg',
   './audio/win.m4a',
-  './audio/tap.ogg',
-  './audio/tap.m4a',
+  './audio/sting.ogg',
+  './audio/sting.m4a',
   './audio/cheer.ogg',
   './audio/cheer.m4a',
 ]
@@ -45,7 +33,13 @@ self.addEventListener('install', function (event) {
     caches
       .open(CACHE)
       .then(function (cache) {
-        return cache.addAll(FILES)
+        return Promise.all(
+          SHELL.map(function (url) {
+            return cache.add(url).catch(function () {
+              return null
+            })
+          }),
+        )
       })
       .then(function () {
         return self.skipWaiting()
