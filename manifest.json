@@ -2,7 +2,7 @@
   "name": "Pipkin Patch",
   "short_name": "Pipkin Patch",
   "description": "A cozy sort puzzle. Fill each pot with one color and watch it bloom.",
-  "start_url": "./index.html?v=39",
+  "start_url": "./index.html?v=40",
   "scope": "./",
   "display": "standalone",
   "background_color": "#c8f7a0",

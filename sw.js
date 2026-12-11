@@ -1,9 +1,9 @@
-const CACHE = 'pipkin-patch-v37'
+const CACHE = 'pipkin-patch-v38'
 const SHELL = [
   './',
-  './?v=39',
+  './?v=40',
   './index.html',
-  './index.html?v=39',
+  './index.html?v=40',
   './privacy.html',
   './credits.html',
   './manifest.json',
@@ -26,6 +26,7 @@ const SHELL = [
   './audio/sting.m4a',
   './audio/cheer.ogg',
   './audio/cheer.m4a',
+  './audio/menu.ogg',
 ]
 
 self.addEventListener('install', function (event) {
@@ -118,6 +119,9 @@ self.addEventListener('fetch', function (event) {
           return response
         })
         .catch(function () {
+          if (event.request.mode !== 'navigate') {
+            return new Response('', { status: 404 })
+          }
           return caches.match('./index.html').then(function (page) {
             return page || offline()
           })
