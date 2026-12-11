@@ -1,4 +1,4 @@
-const CACHE = 'pipkin-patch-v39'
+const CACHE = 'pipkin-patch-v40'
 const SHELL = [
   './index.html',
   './privacy.html',
