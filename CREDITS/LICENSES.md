@@ -6,7 +6,7 @@ Fredoka, a rounded sans by the Fredoka Project. The file is `fonts/fredoka.woff2
 
 # Audio credits
 
-Pipkin Patch bundles these files locally. Nothing is loaded from the network at runtime.
+Flower Bop bundles these files locally. Nothing is loaded from the network at runtime.
 
 ## Music
 
